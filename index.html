@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AquaVenture Team</title>
+<meta name="description" content="Meet the AquaVenture team: Bio-Inspired School Communication and Cooperative UUV Design for Seafloor Monitoring.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Tajawal:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, proud, simple — a team card you reach from a QR code on the printed project card
+   IDEA: the back of the AquaVenture card, continued — same deep-ocean ground, same glassy panels
+   PICTURE: the card's own hero (light rays, logo, the bio-inspired UUV) fading into deep water, seafloor at the end
+   COLOUR and TYPE: one night palette in both themes — deep navy, glass panels, pale sea-blue accent; Roboto like the card, Tajawal for Arabic
+   LAYOUT: one phone-width column; hero, title, twelve tappable rows, supervisor, seafloor footer */
+:root{color-scheme:dark;--bg:#071a48;--deep:#030b22;--ink:#eef5ff;--soft:#a9c4e6;--glass:rgba(120,170,235,.11);--line:rgba(165,205,255,.24);--accent:#8fd3ff}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--deep)}
+body{margin:0;color:var(--ink);font:16px/1.55 Roboto,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;overflow-x:clip;
+  background:linear-gradient(180deg,#0f2d67 0,#0a2153 360px,var(--bg) 640px,#05123a 1200px,var(--deep) 100%)}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{max-width:884px;margin:0 auto;aspect-ratio:884/660;background:url(hero.jpg) center/cover no-repeat;
+  -webkit-mask-image:linear-gradient(180deg,#000 80%,transparent);mask-image:linear-gradient(180deg,#000 80%,transparent)}
+@media (min-width:900px){.hero{
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent),linear-gradient(180deg,#000 80%,transparent);
+  -webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent),linear-gradient(180deg,#000 80%,transparent);mask-composite:intersect}}
+</style>
+<header class="hero" role="img" aria-label="AquaVenture: the bio-inspired underwater vehicle under rays of sunlight, with the project logo"></header>
+
+<style>
+.wrap{max-width:560px;margin:-8px auto 0;padding:0 18px 36px}
+h1{font-size:clamp(30px,8vw,40px);line-height:1.05;margin:0;font-weight:700;text-wrap:balance}
+.ar{font-family:Tajawal,Roboto,sans-serif;font-weight:700;font-size:20px;color:var(--accent);margin:8px 0 0}
+.intro{color:var(--soft);margin:12px 0 22px;font-size:16px}
+</style>
+<main class="wrap">
+  <h1>Meet our team</h1>
+  <p class="ar" lang="ar"><span dir="rtl">تعرّف على فريق AquaVenture</span></p>
+  <p class="intro">Senior project for the Bachelor's degree in Computer Engineering, College of Computers and Information Technology. Tap a name to open her LinkedIn profile.</p>
+
+<style>
+.list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.m{display:flex;align-items:center;gap:14px;min-height:64px;padding:10px 14px;border-radius:14px;text-decoration:none;
+  background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(3px);transition:background .2s,border-color .2s,transform .2s}
+.m:hover{background:rgba(140,190,250,.2);border-color:rgba(190,225,255,.55);transform:translateY(-1px)}
+.m:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.ini{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:15px;
+  background:linear-gradient(160deg,#2f6fb4,#123d77);border:1.5px solid rgba(200,230,255,.55);letter-spacing:.5px}
+.who{flex:1;display:flex;flex-direction:column;line-height:1.3}
+.nm{font-weight:500;font-size:17px}
+.sub{font-size:13px;color:var(--soft)}
+.in{flex:none;width:34px;height:34px}
+</style>
+  <ul class="list" id="team" aria-label="Team members on LinkedIn">
+    <li><a class="m" href="https://www.linkedin.com/in/raghad-alharthi-b18341381" target="_blank" rel="noopener"><span class="ini" aria-hidden="true">RA</span><span class="who"><span class="nm">Raghad Mohammed Alharthi</span><span class="sub">LinkedIn profile</span></span><svg class="in" aria-hidden="true"><use href="#li"/></svg></a></li>
+    <li><a class="m" href="https://www.linkedin.com/in/felwa-alturki-5a1296262" target="_blank" rel="noopener"><span class="ini" aria-hidden="true">FA</span><span class="who"><span class="nm">Felwa Fuad Alturki</span><span class="sub">LinkedIn profile</span></span><svg class="in" aria-hidden="true"><use href="#li"/></svg></a></li>
+    <li><a class="m" href="https://www.linkedin.com/in/wojoud-alzahrani-430616354" target="_blank" rel="noopener"><span class="ini" aria-hidden="true">WA</span><span class="who"><span class="nm">Wojoud Ramzi Alzahrani</span><span class="sub">LinkedIn profile</span></span><svg class="in" aria-hidden="true"><use href="#li"/></svg></a></li>
+    <li><a class="m" href="https://www.linkedin.com/in/aabeeralghamdi" target="_blank" rel="noopener"><span class="ini" aria-hidden="true">AA</span><span class="who"><span class="nm">Abeer Abdullah Alghamdi</span><span class="sub">LinkedIn profile</span></span><svg class="in" aria-hidden="true"><use href="#li"/></svg></a></li>
+    <li><a class="m" href="https://www.linkedin.com/in/reemalharthi1" target="_blank" rel="noopener"><span class="ini" aria-hidden="true">RA</span><span class="who"><span class="nm">Reem Mansour Alharthi</span><span class="sub">LinkedIn profile</span></span><svg class="in" aria-hidden="true"><use href="#li"/></svg></a></li>
+    <li><a class="m" href="https://www.linkedin.com/in/hana-alshamrani-855946228" target="_blank" rel="noopener"><span class="ini" aria-hidden="true">HA</span><span class="who"><span class="nm">Hana Mansour Al Shamrani</span><span class="sub">LinkedIn profile</span></span><svg class="in" aria-hidden="true"><use href="#li"/></svg></a></li>
+    <li><a class="m" href="https://www.linkedin.com/in/remas-alotaibi-14145339a" target="_blank" rel="noopener"><span class="ini" aria-hidden="true">RA</span><span class="who"><span class="nm">Remas Ayed Alotaibi</span><span class="sub">LinkedIn profile</span></span><svg class="in" aria-hidden="true"><use href="#li"/></svg></a></li>
+    <li><a class="m" href="https://www.linkedin.com/in/rasha-alsalmi-537394344" target="_blank" rel="noopener"><span class="ini" aria-hidden="true">RA</span><span class="who"><span class="nm">Rasha Ibrahim Alsalmi</span><span class="sub">LinkedIn profile</span></span><svg class="in" aria-hidden="true"><use href="#li"/></svg></a></li>
+    <li><a class="m" href="https://www.linkedin.com/in/lamar-altalhi-139388312" target="_blank" rel="noopener"><span class="ini" aria-hidden="true">LA</span><span class="who"><span class="nm">Lamar Bader Altalhi</span><span class="sub">LinkedIn profile</span></span><svg class="in" aria-hidden="true"><use href="#li"/></svg></a></li>
+    <li><a class="m" href="https://www.linkedin.com/in/bushrakhaled228" target="_blank" rel="noopener"><span class="ini" aria-hidden="true">BA</span><span class="who"><span class="nm">Bushra Khaled Algashmari</span><span class="sub">LinkedIn profile</span></span><svg class="in" aria-hidden="true"><use href="#li"/></svg></a></li>
+    <li><a class="m" href="https://www.linkedin.com/in/asma-abdulqader" target="_blank" rel="noopener"><span class="ini" aria-hidden="true">AQ</span><span class="who"><span class="nm">Asmaa Mohamed Abdul Qadeer</span><span class="sub">LinkedIn profile</span></span><svg class="in" aria-hidden="true"><use href="#li"/></svg></a></li>
+    <li><a class="m" href="https://www.linkedin.com/in/deema-musaed-althagfi-" target="_blank" rel="noopener"><span class="ini" aria-hidden="true">DA</span><span class="who"><span class="nm">Deema Musaed Althagfi</span><span class="sub">LinkedIn profile</span></span><svg class="in" aria-hidden="true"><use href="#li"/></svg></a></li>
+  </ul>
+
+<style>
+.sup{margin:22px 0 0;padding:14px 16px;border-radius:14px;border:1px dashed var(--line);color:var(--soft);text-align:center}
+.sup b{color:var(--ink);font-weight:500}
+</style>
+  <p class="sup">Supervised by <b>Prof. Faris Almalki</b></p>
+</main>
+
+<style>
+.floor{min-height:240px;display:flex;align-items:flex-end;justify-content:center;padding:0 18px 26px;text-align:center;
+  background:linear-gradient(180deg,var(--deep) 0,rgba(3,11,34,0) 45%),url(seafloor.jpg) center bottom/cover no-repeat}
+.floor p{margin:0;max-width:520px;font-size:13px;color:var(--soft);line-height:1.5}
+.floor b{display:block;color:var(--ink);font-size:16px;font-weight:700;letter-spacing:.06em;margin-bottom:4px}
+</style>
+<footer class="floor">
+  <p><b>AquaVenture</b>Bio-Inspired School Communication and Cooperative UUV Design for Seafloor Monitoring</p>
+</footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="li" viewBox="0 0 34 34">
+    <rect x="1" y="1" width="32" height="32" rx="7" fill="#0a66c2" stroke="rgba(255,255,255,.55)" stroke-width="1.2"/>
+    <rect x="8" y="13.5" width="4" height="12" rx=".6" fill="#fff"/>
+    <circle cx="10" cy="9.6" r="2.3" fill="#fff"/>
+    <path d="M15 13.5h3.8v1.8c.7-1.2 2.1-2.1 4-2.1 3.1 0 4.2 2 4.2 5.2v7.1h-4v-6.3c0-1.5-.3-2.7-1.8-2.7s-2.2 1.1-2.2 2.7v6.3h-4z" fill="#fff"/>
+  </symbol>
+</svg>
+</body>
+</html>
